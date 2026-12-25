@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: quastions-generator
+  data:
+    mongodb:
+      uri: mongodb://admin:admin@localhost:27017/quiquastionszdb?authSource=admin
+server:
+  port: 9097
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    hostname: localhost
+    prefer-ip-address: false
+    instance-id: QUIZE-SERVICES-${spring.application.instance_id:${random.value}}
+
+# for automatic refresh actuator on property
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+  # rabbitMQ related config
+rabbitmq:
+  host: localhost
+  port: 5672
+  username: guest
+  password: guest
+
+config:
+  value: you are in default property from git new content rabbit installed   quize final check
