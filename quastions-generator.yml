@@ -11,6 +11,9 @@ spring:
           destination: quize-created 
           group: ${spring.application.name}
 
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
           
   
 server:
