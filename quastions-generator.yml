@@ -4,7 +4,15 @@ spring:
   data:
     mongodb:
       uri: mongodb://admin:admin123@localhost:27017/quiquastionszdb?authSource=admin
-      
+  cloud:
+    stream:
+      bindings:
+        getCreatedbinding-in-0:
+          destination: quize-created 
+          group: ${spring.application.name}
+
+          
+  
 server:
   port: 9097
 
