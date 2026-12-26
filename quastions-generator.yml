@@ -4,6 +4,7 @@ spring:
   data:
     mongodb:
       uri: mongodb://admin:admin@localhost:27017/quiquastionszdb?authSource=admin
+      
 server:
   port: 9097
 

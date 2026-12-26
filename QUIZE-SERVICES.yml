@@ -4,6 +4,18 @@ spring:
   data:
     mongodb:
       uri: mongodb://admin:admin@localhost:27017/quizdb?authSource=admin
+  cloud:
+    stream:
+      bindings:
+        # quizConsumer-in-0:
+        #   destination: quiz-topic
+          
+
+        quizCreatedbinding-out-0:
+          destination: quize-created 
+          group: ${spring.application.name}
+
+          
 server:
   port: 9092
 
@@ -32,5 +44,10 @@ rabbitmq:
   username: guest
   password: guest
 
+
 config:
   value: you are in default property from git new content rabbit installed   quize final check
+
+cloud:
+
+
