@@ -10,7 +10,8 @@ spring:
         getCreatedbinding-in-0:
           destination: quize-created 
           group: ${spring.application.name}
-
+        getCreatedbinding-out-0:
+          destination: quize-acknoledgement 
   ai:
     openai:
       api-key: ${OPENAI_API_KEY}
