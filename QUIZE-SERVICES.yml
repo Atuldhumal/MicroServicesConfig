@@ -14,10 +14,11 @@ spring:
 
         quizCreatedbinding-out-0:
           destination: quize-created
+    
       kafka:
         binder:
-          brokers: 
-            -localhost:9098
+          brokers:
+            - localhost:9098
 
           
 server:

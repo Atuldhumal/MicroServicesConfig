@@ -14,10 +14,11 @@ spring:
           group: ${spring.application.name}
         getquizbinding-out-0:
           destination: acknoledgementreceived 
+     
       kafka:
         binder:
           brokers:
-            -localhost:9098
+            - localhost:9098
             
   ai:
     openai:
