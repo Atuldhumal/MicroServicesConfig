@@ -11,7 +11,7 @@ spring:
           destination: quize-created 
           group: ${spring.application.name}
         getCreatedbinding-out-0:
-          destination: quize-acknoledgement 
+          destination: acknoledgementreceived 
   ai:
     openai:
       api-key: ${OPENAI_API_KEY}

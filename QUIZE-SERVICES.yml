@@ -7,9 +7,9 @@ spring:
   cloud:
     stream:
       bindings:
-        # quizConsumer-in-0:
-        #   destination: quiz-topic
-          
+        acknoledgementreceived-in-0:
+          destination: acknoledgementreceived
+          group: ${spring.application.name}
 
         quizCreatedbinding-out-0:
           destination: quize-created 
