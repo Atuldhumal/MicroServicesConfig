@@ -5,12 +5,14 @@ spring:
     mongodb:
       uri: mongodb://admin:admin123@localhost:27017/quiquastionszdb?authSource=admin
   cloud:
+    function:
+        defination: getquizbinding
     stream:
       bindings:
-        getCreatedbinding-in-0:
+        getquizbinding-in-0:
           destination: quize-created 
           group: ${spring.application.name}
-        getCreatedbinding-out-0:
+        getquizbinding-out-0:
           destination: acknoledgementreceived 
   ai:
     openai:

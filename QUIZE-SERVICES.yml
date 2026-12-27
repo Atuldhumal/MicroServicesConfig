@@ -4,6 +4,7 @@ spring:
   data:
     mongodb:
       uri: mongodb://admin:admin123@localhost:27017/quizdb?authSource=admin
+  
   cloud:
     stream:
       bindings:
@@ -12,8 +13,7 @@ spring:
           group: ${spring.application.name}
 
         quizCreatedbinding-out-0:
-          destination: quize-created 
-          group: ${spring.application.name}
+          destination: quize-created
 
           
 server:
