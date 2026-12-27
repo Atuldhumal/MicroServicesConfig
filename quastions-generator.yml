@@ -18,7 +18,7 @@ spring:
       kafka:
         binder:
           brokers:
-            - localhost:9098
+            - localhost:9092
             
   ai:
     openai:
@@ -58,3 +58,5 @@ spring.cloud.stream.kafka.binder.brokers
 
 config:
   value: you are in default property from git new content rabbit installed   quize final check
+
+
