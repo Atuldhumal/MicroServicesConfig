@@ -53,7 +53,7 @@ management:
 #   username: guest
 #   password: guest
 
-spring.cloud.stream.kafka.binder.brokers
+
 
 
 config:
